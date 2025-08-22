@@ -1,0 +1,67 @@
+name: tvapp
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.1 # Add this line
+  flutter_secure_storage: ^9.0.0
+  share_plus: ^7.2.1
+  url_launcher: ^6.2.6
+  video_player: ^2.7.0
+
+
+  cupertino_icons: ^1.0.8
+  file_picker: ^8.0.0+1
+  intl: ^0.19.0
+  flutter_svg: ^2.0.10+1 # Added flutter_svg dependency
+  flutter_native_splash: ^2.4.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: "^0.14.4"
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "lib/images/NWIS6.png"
+
+  min_sdk_android: 21
+
+  flutter_lints: ^5.0.0
+  flutter_native_splash: ^2.3.1
+
+flutter:
+
+
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - lib/images/
+
+flutter_native_splash:
+  color: "#ffffff" # Background color if the image doesn't cover entirely
+  # Removed 'image' property as 'background_image' will handle the full splash
+  image: lib/images/icon.jpg # Your TV9 Network image as the full background
+
+  # Ensure these are enabled for generation on platforms
+  android: true
+  ios: true
+  web: false # Set to true if you need web splash screen
+
+  # For Android 12, using background_image is also recommended
+  android_12:
+    image: lib/images/icon.jpg
+    color: "#ffffff"
