@@ -1,8 +1,8 @@
 NWIS (News Workflow Information System) – Flutter App
 
-============================================================
+==================================================
 Project Overview
-============================================================
+===================================================
 This is a mobile module of the News Workflow Information System (NWIS), allowing reporters to:
 - 📝 Submit news reports
 - 📂 View uploaded content
