@@ -80,9 +80,8 @@ lib/
 ├── view_direct_uploaded_page.dart
 ├── session_manager.dart
 
-============================================================
 Testing & Deployment Notes
-============================================================
+
 - Android testing is possible on emulator or physical device.
 - iOS testing requires macOS + Xcode (or cloud CI like Codemagic/Bitrise).
 - Release builds should be signed before publishing.
