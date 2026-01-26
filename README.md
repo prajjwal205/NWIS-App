@@ -1,16 +1,12 @@
 NWIS (News Workflow Information System) – Flutter App
 
-==================================================
 Project Overview
-===================================================
 This is a mobile module of the News Workflow Information System (NWIS), allowing reporters to:
 - 📝 Submit news reports
 - 📂 View uploaded content
 - 🧾 Track their assignment status
 
-============================================================
 Dependencies
-============================================================
 flutter:
 sdk: flutter
 http: ^1.2.1
@@ -25,9 +21,7 @@ flutter_svg: ^2.0.10+1
 flutter_native_splash: ^2.4.6
 flutter_launcher_icons: ^0.14.4
 
-============================================================
 Platform Compatibility
-============================================================
 Android:
 - Min SDK 21 = Android 5.0 Lollipop (released in 2014)
 - Will NOT install on devices running Android 4.x (KitKat or older)
@@ -38,9 +32,7 @@ iOS:
 - Will NOT run on iPhone 5 or older
 - Will run on iPhone 5S, 6, 6 Plus, and newer (iOS 11 → iOS 18)
 
-============================================================
 Permissions & Configurations
-============================================================
 Android (AndroidManifest.xml):
 <uses-permission android:name="android.permission.INTERNET"/>
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
@@ -53,9 +45,7 @@ iOS (Info.plist):
 <key>NSMicrophoneUsageDescription</key>
 <string>We need access to record audio.</string>
 
-============================================================
 Main Files & Purpose
-============================================================
 main.dart
 - App entry point. Launches Splashscreen and routes accordingly.
 
@@ -80,9 +70,7 @@ session_manager.dart
 api_service.dart
 - Handles API calls like login, file upload, fetch uploaded files, etc.
 
-============================================================
 Folder Structure
-============================================================
 lib/
 ├── main.dart
 ├── splashscreen.dart
